@@ -32,7 +32,7 @@ jobs:
         run: npm ci
 
       - name: Build Angular app
-        run: npm run build -- --base-href /anthara-health/
+        run: npm run build -- --base-href /anthara_health/
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v3
