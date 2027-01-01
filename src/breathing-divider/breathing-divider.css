@@ -1,0 +1,43 @@
+:host {
+  display: block;
+}
+
+.breathing-pause {
+  position: relative;
+  min-height: 265px;
+  padding: 70px 20px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: var(--butter);
+  text-align: center;
+}
+
+blockquote {
+  max-width: 760px;
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--hand);
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.quote-mark {
+  position: absolute;
+  left: 8%;
+  top: 18px;
+  color: var(--sage);
+  font-family: Georgia, serif;
+  font-size: 7rem;
+  line-height: 1;
+}
+
+.quote-flower {
+  position: absolute;
+  right: 9%;
+  bottom: 20px;
+  color: var(--sage);
+  font-size: 3.4rem;
+  transform: rotate(12deg);
+}

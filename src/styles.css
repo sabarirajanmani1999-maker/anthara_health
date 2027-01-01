@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=DM+Sans:wght@400;500;600&family=Nunito:wght@400;600;700&display=swap');
+
+:root {
+  --ink: #173b35;
+  --ink-soft: #365b54;
+  --sage: #5d7658;
+  --sage-light: #dce6d5;
+  --sage-pale: #eef4ea;
+  --peach: #f5d4c5;
+  --peach-light: #f9e7dd;
+  --butter: #f7efbf;
+  --paper: #fbf7ed;
+  --white: #fffdf8;
+  --line: #cbd8c5;
+  --hand: 'Caveat', 'Comic Sans MS', cursive;
+  --sans: 'Nunito', 'DM Sans', Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: var(--peach);
+  color: var(--ink);
+}

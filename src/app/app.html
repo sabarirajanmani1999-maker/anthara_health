@@ -1,0 +1,45 @@
+<div id="app-shell" class="app-shell">
+  <app-header></app-header>
+  <main id="main-content">
+    <app-hero></app-hero>
+    <app-breathing-divider></app-breathing-divider>
+    <app-timeline></app-timeline>
+  </main>
+  <app-footer></app-footer>
+</div>
+
+@if (isPopupVisible) {
+  <section
+    id="booking-popup"
+    class="booking-popup"
+    [class.compact]="isPopupCompact"
+    aria-label="Book a therapy session"
+  >
+    @if (isPopupCompact) {
+      <button
+        type="button"
+        class="compact-booking-button"
+        aria-label="Open book a session popup"
+        (click)="openBookingPopup()"
+      >
+        <span aria-hidden="true">✦</span>
+        <span>Book a Session</span>
+      </button>
+    } @else {
+      <button
+        type="button"
+        class="booking-popup-close"
+        aria-label="Close book a session popup"
+        (click)="closeBookingPopup()"
+      >
+        <span aria-hidden="true">×</span>
+      </button>
+      <p class="booking-popup-eyebrow">A gentle first step</p>
+      <h2>Book a Session</h2>
+      <p>
+        Take a moment for yourself. Choose a safe, confidential space to begin at your own pace.
+      </p>
+      <a class="booking-popup-action" href="#contact" (click)="closeBookingPopup()">Let's talk</a>
+    }
+  </section>
+}
